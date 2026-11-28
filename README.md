@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Amr A. El-Mokadam 👋</h1>
+<h1 align="center">Hi there, I'm Amr A. El-Mokadam</h1>
 
 <h3 align="center">Communications Engineering Graduate | CyberOps Associate | AI & Cloud Developer</h3>
 
@@ -13,20 +13,20 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-🎓 **Communications Engineering Graduate** from Suez Canal University (Class of 2026), specializing in Cybersecurity, Cloud Computing, and AI-driven applications.
+ **Communications Engineering Graduate** from Suez Canal University (Class of 2026), specializing in Cybersecurity, Cloud Computing, and AI-driven applications.
 
 I don't just study technology — I build with it. I have a strong foundation in networking and cybersecurity, coupled with hands-on experience in full-stack and mobile development.
 
-- 🔐 **Cybersecurity:** Cisco Certified CyberOps Associate. Experience in SOC operations, threat detection, incident response, and network security (VPN, IPsec, Firewall).
-- 🤖 **AI & Cloud:** Team Lead & QA Manager of **Sign AI**, a real-time Text-to-Sign Language Cloud API built with FastAPI, Azure VMSS, OpenNMT, and MediaPipe.
-- 💻 **Software Development:** Mobile App Developer (Flutter/Dart) and Network Automation (Python, REST APIs).
-- ⚛️ **Future Tech:** Exploring Quantum Computing (QBronze Qiskit Diploma).
+-  **Cybersecurity:** Cisco Certified CyberOps Associate. Experience in SOC operations, threat detection, incident response, and network security (VPN, IPsec, Firewall).
+-  **AI & Cloud:** Team Lead & QA Manager of **Sign AI**, a real-time Text-to-Sign Language Cloud API built with FastAPI, Azure VMSS, OpenNMT, and MediaPipe.
+-  **Software Development:** Mobile App Developer (Flutter/Dart) and Network Automation (Python, REST APIs).
+-  **Future Tech:** Exploring Quantum Computing (QBronze Qiskit Diploma).
 
 ---
 
-### 🛠️ Tech Stack & Tools
+###  Tech Stack & Tools
 
 **Languages:**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -46,7 +46,7 @@ I don't just study technology — I build with it. I have a strong foundation in
 
 ---
 
-### 🏆 Certifications
+###  Certifications
 
 - **Cisco Certified CyberOps Associate** - Cisco Networking Academy
 - **Building LLM Applications With Prompt Engineering** - NVIDIA Deep Learning Institute
@@ -56,7 +56,7 @@ I don't just study technology — I build with it. I have a strong foundation in
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=amr-ahmed-exe&show_icons=true&theme=tokyonight" alt="Amr's GitHub Stats" />
